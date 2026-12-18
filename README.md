@@ -11,6 +11,7 @@ Projeto do bootcamp de Análise de Dados da TripleTen (Sprint 3).
 - Python: pandas, NumPy, Matplotlib
 - Limpeza de dados e análise exploratória
 - Jupyter Notebook
+- Ambiente usado: Python 3.9 (plataforma da TripleTen)
 
 ## 📁 Estrutura
 
@@ -34,7 +35,12 @@ pip install pandas numpy matplotlib jupyter
 jupyter notebook instacart_analise.ipynb
 ```
 
-As outras quatro tabelas (`products.csv`, `order_products.csv`, `aisles.csv` e `departments.csv`) foram fornecidas pela TripleTen e não estão neste repositório.
+As outras quatro tabelas (`products.csv`, `order_products.csv`, `aisles.csv` e `departments.csv`) foram fornecidas pela TripleTen e não estão neste repositório. O notebook lê as cinco tabelas na pasta `/datasets/` (`instacart_orders.csv`, `products.csv`, `order_products.csv`, `aisles.csv` e `departments.csv`); para rodar localmente, coloque os CSVs nessa pasta ou ajuste os caminhos nas células de carregamento.
+
+## ⚠️ Limitações e próximos passos
+
+- A análise é descritiva: mostra padrões de pedidos por dia e horário, não as causas desses padrões.
+- Próximo passo: cruzar dia e horário com departamentos e produtos para apoiar decisões de estoque e promoção.
 
 ## 📫 Contato
 
